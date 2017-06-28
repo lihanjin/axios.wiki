@@ -1,1 +1,1 @@
-Welcome to the axios wiki!  react ajax组件
+这是 react ajax组件
